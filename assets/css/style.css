@@ -1,22 +1,26 @@
 /* ==========================================================================
    Gustavo Gomes — portfolio
-   Palette from the project illustrations: lavender paper, indigo ink,
-   violet accent, blush highlight.
+   Palette "Mist blue": cool blue-white paper, navy ink, royal-blue accent
+   (matches the blue project illustrations), one soft glow in the hero.
    Type: Fraunces (light display serif) + Inter (text).
    Structure: every section is its own band with the same header pattern.
    ========================================================================== */
 
 :root {
-  --paper: #f5f4fa;
-  --white: #fdfdff;
-  --tint: #ebe8f8;
-  --ink: #1c1a3a;
-  --body: #3a3858;
-  --muted: #5f5c7e;
-  --line: #dcd9ec;
-  --accent: #5444d6;
-  --accent-soft: #c9c2f7;
-  --blush: #f6d9d8;
+  --paper: #f3f6fa;
+  --white: #fcfdff;
+  --tint: #e3ebf6;
+  --ink: #13203a;
+  --body: #34425c;
+  --muted: #55627b;
+  --line: #d5deea;
+  --line-strong: #cad6e8;
+  --card-line: #dee6f1;
+  --tag-line: #e0e7f2;
+  --accent: #2f5fd0;
+  --accent-soft: #bcd0f5;
+  --footer-text: #a9b6cc;
+  --footer-dim: #8593ab;
 
   --serif: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -85,7 +89,7 @@ a {
 }
 
 ::selection {
-  background: var(--blush);
+  background: var(--accent-soft);
   color: var(--ink);
 }
 
@@ -108,7 +112,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(245, 244, 250, 0.92);
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s ease;
 }
@@ -190,10 +194,9 @@ a {
 
 .hero {
   position: relative;
-  /* Soft blobs echoing the illustration backgrounds; static, no filters. */
+  /* One soft glow in the palette's own hue; static, no filters. */
   background:
-    radial-gradient(ellipse 42% 48% at 86% 30%, rgba(201, 194, 247, 0.55), transparent 70%),
-    radial-gradient(ellipse 30% 34% at 70% 78%, rgba(246, 217, 216, 0.7), transparent 70%),
+    radial-gradient(ellipse 45% 55% at 88% 28%, color-mix(in srgb, var(--accent-soft) 45%, transparent), transparent 70%),
     var(--paper);
 }
 
@@ -322,7 +325,7 @@ a {
 }
 
 .projects .section-head {
-  border-bottom-color: #d2cdeb;
+  border-bottom-color: var(--line-strong);
 }
 
 .section-head--split {
@@ -364,7 +367,7 @@ a {
   object-fit: cover;
   object-position: 50% 32%;
   border-radius: var(--radius);
-  background: #1c1a3a;
+  background: var(--ink);
 }
 
 .about__text {
@@ -399,7 +402,7 @@ a {
   min-height: 2.5rem;
   padding: 0 1.1rem;
   border-radius: 999px;
-  border: 1px solid #cdc8e8;
+  border: 1px solid var(--line-strong);
   font-size: 0.9375rem;
   color: var(--muted);
   transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
@@ -431,7 +434,7 @@ a {
   display: flex;
   flex-direction: column;
   background: var(--white);
-  border: 1px solid #e2dff2;
+  border: 1px solid var(--card-line);
   border-radius: var(--radius);
   overflow: hidden;
   transition: border-color 0.25s ease;
@@ -450,7 +453,7 @@ a {
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #fff;
-  border-bottom: 1px solid #eceaf6;
+  border-bottom: 1px solid var(--card-line);
 }
 
 .card__media img {
@@ -514,7 +517,7 @@ a {
   line-height: 1.4;
   color: var(--body);
   background: var(--paper);
-  border: 1px solid #e4e1f3;
+  border: 1px solid var(--tag-line);
 }
 
 /* ---------- Skills ---------- */
@@ -550,7 +553,7 @@ a {
 
 .site-footer {
   background: var(--ink);
-  color: #aeabcb;
+  color: var(--footer-text);
 }
 
 .footer__top {
@@ -560,7 +563,7 @@ a {
   justify-content: space-between;
   gap: 2rem;
   padding-block: clamp(3.5rem, 7vw, 5rem) 2.5rem;
-  border-bottom: 1px solid rgba(245, 244, 250, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .footer__name {
@@ -596,7 +599,7 @@ a {
   width: 2.75rem;
   height: 2.75rem;
   border-radius: 50%;
-  border: 1px solid rgba(245, 244, 250, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   color: var(--paper);
   transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
@@ -623,12 +626,12 @@ a {
   gap: 0.5rem 2rem;
   padding-block: 1.5rem 2rem;
   font-size: 0.8125rem;
-  color: #8c89ad;
+  color: var(--footer-dim);
 }
 
 .footer__bottom a {
   text-decoration: underline;
-  text-decoration-color: rgba(245, 244, 250, 0.25);
+  text-decoration-color: rgba(255, 255, 255, 0.22);
   text-underline-offset: 0.2em;
 }
 
