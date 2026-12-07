@@ -4,63 +4,52 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gustavo Gomes | AI &amp; Advanced Analytics</title>
+    <meta name="theme-color" content="#F5F4FA" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,200..400&family=Inter:wght@400..600&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
     <!-- Header -->
-    <header id="main-header">
-      <nav class="nav-container">
-        <div class="logo">
-          <a href="#home">Gustavo Gomes</a>
-        </div>
-        <div class="nav-right">
-          <ul class="nav-links">
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="wordmark" href="#home">Gustavo Gomes</a>
+        <nav>
+          <ul class="nav">
             <li><a href="#home" class="nav-link">Home</a></li>
             <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#projects" class="nav-link">Projects</a></li>
             <li><a href="#skills" class="nav-link">Skills</a></li>
           </ul>
-          <button class="menu-toggle" aria-label="Toggle menu">
-            <span></span><span></span>
-          </button>
-        </div>
-      </nav>
+        </nav>
+      </div>
     </header>
 
     <main>
       <!-- Hero -->
       <section id="home" class="hero">
-        <div class="hero-grid-bg"></div>
-        <div class="hero-glow"></div>
-        <div class="container">
-          <div class="hero-content">
-            <p class="hero-eyebrow">AI &amp; Advanced Analytics</p>
-            <h1 class="hero-name">
-              <span class="hero-name-line">GUSTAVO</span>
-              <span class="hero-name-line">GOMES</span>
-            </h1>
-            <div class="hero-divider"></div>
-            <p class="hero-bio">
+        <div class="wrap hero__inner">
+          <p class="hero__eyebrow">AI &amp; Advanced Analytics</p>
+          <h1 class="hero__name">
+            <span class="hero__line">GUSTAVO</span>
+            <span class="hero__line hero__line--indent">GOMES</span>
+          </h1>
+          <div class="hero__divider" aria-hidden="true"></div>
+          <div class="hero__bottom">
+            <p class="hero__bio">
               Translating complex data into strategic insights. Designing
               scalable ML and GenAI models to optimize processes and solve real
               business challenges.
             </p>
-            <div class="hero-cta">
-              <a href="#projects" class="btn btn-primary">View Projects</a>
+            <div class="hero__cta">
+              <a href="#projects" class="btn btn--solid">View Projects</a>
               <a
                 href="https://github.com/Gomes-Gustavo"
-                class="btn btn-ghost"
+                class="btn btn--line"
                 target="_blank"
                 rel="noopener noreferrer"
                 >GitHub Profile</a
@@ -71,38 +60,42 @@
       </section>
 
       <!-- About -->
-      <section id="about" class="about">
-        <div class="container">
-          <div class="section-header" data-aos="fade-up">
+      <section id="about" class="section about">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="section-label">01 — Profile</span>
             <h2 class="section-title">About</h2>
           </div>
-          <div class="about-layout">
-            <div
-              class="about-image-wrap"
-              data-aos="fade-right"
-              data-aos-delay="100"
-            >
-              <img src="assets/images/profile1.jpeg" alt="Gustavo Gomes" />
-            </div>
-            <div
-              class="about-text-wrap"
-              data-aos="fade-left"
-              data-aos-delay="200"
-            >
+          <div class="about__grid">
+            <figure class="portrait">
+              <img
+                src="assets/images/profile.webp"
+                alt="Gustavo Gomes"
+                width="720"
+                height="1280"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="about__text">
               <p>
-                I am a Computer Engineering student at Instituto Mauá de
-                Tecnologia, focused on combining advanced analytics, robust
-                software engineering, and business strategy.
+                I build Machine Learning and Generative AI solutions that turn
+                enterprise data into business decisions.
               </p>
               <p>
-                Currently, I work in the AI and Advanced Analytics unit at
-                Visagio (VLabs), developing Machine Learning, NLP and Generative
-                AI models to solve complex operational challenges. By
-                integrating computer science fundamentals and DevOps practices
-                into my workflow, I ensure that the solutions I build are
-                scalable and production-ready. My main goal is to translate raw
-                data into strategic assets, optimizing processes and driving
-                measurable value for large-scale clients.
+                At Visagio (VLabs), I work across Data Science, Advanced
+                Analytics and Generative AI within multidisciplinary teams of
+                consultants, engineers and data scientists. I lead analytics
+                initiatives end to end, from data ingestion and exploratory
+                analysis to predictive modeling and validation, and translate
+                complex models and GenAI solutions into clear recommendations
+                for executive leadership.
+              </p>
+              <p>
+                Before that, at ABB, I engineered Computer Vision and Video
+                Analytics solutions to automate real-time monitoring of
+                industrial assets and processes, working with clients to turn
+                technical diagnostics into operational improvements.
               </p>
               <p>
                 I believe the most powerful AI systems go beyond technical
@@ -110,45 +103,41 @@
                 decision-making, solve real-world business problems, and deliver
                 direct impact.
               </p>
+              <p>
+                Alongside my work, I'm completing a degree in Computer
+                Engineering at Instituto Mauá de Tecnologia.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
       <!-- Projects -->
-      <section id="projects" class="projects">
-        <div class="container">
-          <div class="section-header" data-aos="fade-up">
-            <h2 class="section-title">Selected Projects</h2>
+      <section id="projects" class="section projects">
+        <div class="wrap">
+          <div class="section-head section-head--split">
+            <div>
+              <span class="section-label">02 — Work</span>
+              <h2 class="section-title">Selected Projects</h2>
+            </div>
+            <div class="filters" role="group">
+              <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter" type="button" data-filter="ml-ai" aria-pressed="false">ML &amp; AI</button>
+              <button class="filter" type="button" data-filter="software" aria-pressed="false">Software</button>
+            </div>
           </div>
 
-          <div class="project-filter" data-aos="fade-up" data-aos-delay="100">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="ml-ai">ML &amp; AI</button>
-            <button class="filter-btn" data-filter="software">Software</button>
-          </div>
-
-          <div class="projects-grid">
+          <div class="cards">
             <!-- Project 1 - ML/AI -->
-            <div class="project-card" data-category="ml-ai">
-              <a
-                href="https://github.com/Gomes-Gustavo/credit-card-fraud-detection"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/fraud_detection.jpg"
-                    alt="Fraud Detection Solution"
-                  />
+            <article class="card" data-category="ml-ai">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/credit-card-fraud-detection" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/fraud_detection.webp" alt="Fraud Detection Solution" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">ML / AI</span>
-                  </div>
-                  <h3>Credit Card Fraud Detection</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">ML / AI</span>
+                  <h3 class="card__title">Credit Card Fraud Detection</h3>
+                  <p class="card__desc">
                     A machine learning solution that identifies fraudulent
                     credit card transactions. This project tackles extreme data
                     imbalance, implements custom feature engineering, and
@@ -156,36 +145,23 @@
                     decisions, making it suitable for real-world financial
                     security applications.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>scikit-learn</span>
-                    <span>XGBoost</span>
-                    <span>SHAP</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>scikit-learn</li><li>XGBoost</li><li>SHAP</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Project 2 - ML/AI -->
-            <div class="project-card" data-category="ml-ai">
-              <a
-                href="https://github.com/Gomes-Gustavo/sentiment140-classifier"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/nlp.jpg"
-                    alt="NLP Sentiment Analysis"
-                  />
+            <article class="card" data-category="ml-ai">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/sentiment140-classifier" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/nlp.webp" alt="NLP Sentiment Analysis" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">NLP</span>
-                  </div>
-                  <h3>Sentiment Analysis</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">NLP</span>
+                  <h3 class="card__title">Sentiment Analysis</h3>
+                  <p class="card__desc">
                     A sentiment analysis solution capable of classifying tweets
                     as positive or negative with high accuracy. Built using
                     Word2Vec embeddings and a custom Long Short Term Memory
@@ -193,36 +169,23 @@
                     through a complete pipeline including cleaning,
                     tokenization, and vectorization.
                   </p>
-                  <div class="project-tech">
-                    <span>PyTorch</span>
-                    <span>Word2Vec</span>
-                    <span>LSTM</span>
-                    <span>NLP</span>
-                  </div>
+                  <ul class="tags">
+                    <li>PyTorch</li><li>Word2Vec</li><li>LSTM</li><li>NLP</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Project 3 - ML/AI -->
-            <div class="project-card" data-category="ml-ai">
-              <a
-                href="https://github.com/Gomes-Gustavo/cnn-cifar10-classifier"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/cifar10.jpg"
-                    alt="Image Classification Solution"
-                  />
+            <article class="card" data-category="ml-ai">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/cnn-cifar10-classifier" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/cifar10.webp" alt="Image Classification Solution" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">Computer Vision</span>
-                  </div>
-                  <h3>CNN Image Classifier</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">Computer Vision</span>
+                  <h3 class="card__title">CNN Image Classifier</h3>
+                  <p class="card__desc">
                     A deep learning image classification solution that
                     accurately categorizes images into 10 different classes
                     using Convolutional Neural Networks (CNN). This project
@@ -231,37 +194,23 @@
                     techniques, model architecture design, and comprehensive
                     evaluation.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>TensorFlow</span>
-                    <span>Keras</span>
-                    <span>CNN</span>
-                    <span>Computer Vision</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>TensorFlow</li><li>Keras</li><li>CNN</li><li>Computer Vision</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Project 4 - Software -->
-            <div class="project-card" data-category="software">
-              <a
-                href="https://github.com/Gomes-Gustavo/portfolio"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/portfolio.jpg"
-                    alt="Portfolio Website"
-                  />
+            <article class="card" data-category="software">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/portfolio" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/portfolio.webp" alt="Portfolio Website" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">Frontend</span>
-                  </div>
-                  <h3>Portfolio Website</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">Frontend</span>
+                  <h3 class="card__title">Portfolio Website</h3>
+                  <p class="card__desc">
                     A responsive personal portfolio website designed and
                     implemented from scratch using modern front-end
                     technologies. Features a clean, professional design with
@@ -269,38 +218,23 @@
                     showcase. Built with a focus on accessibility, performance,
                     and user experience.
                   </p>
-                  <div class="project-tech">
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>JavaScript</span>
-                    <span>Responsive Design</span>
-                  </div>
+                  <ul class="tags">
+                    <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Project 5 - ML/AI -->
-            <div class="project-card" data-category="ml-ai">
-              <a
-                href="https://github.com/Gomes-Gustavo/medical-xray-yolo"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/medical_xray.jpg"
-                    alt="Medical X-Ray Finding Detection"
-                  />
+            <article class="card" data-category="ml-ai">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/medical-xray-yolo" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/medical_xray.webp" alt="Medical X-Ray Finding Detection" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category"
-                      >Computer Vision / Healthcare</span
-                    >
-                  </div>
-                  <h3>Medical X-Ray Finding Detection</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">Computer Vision / Healthcare</span>
+                  <h3 class="card__title">Medical X-Ray Finding Detection</h3>
+                  <p class="card__desc">
                     An advanced deep learning project applying YOLOv8 to detect
                     14 thoracic findings in chest X-rays from the VinBigData
                     dataset. Features DICOM processing, model adaptation for
@@ -308,111 +242,69 @@
                     Developed under zero-cost constraints, demonstrating a full
                     MLOps pipeline from data to evaluation.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>PyTorch</span>
-                    <span>YOLOv8</span>
-                    <span>Computer Vision</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>PyTorch</li><li>YOLOv8</li><li>Computer Vision</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Project 6 - ML/AI and Software -->
-            <div class="project-card" data-category="ml-ai software">
-              <a
-                href="https://github.com/Gomes-Gustavo/real-time-anomaly-detection"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/mlops_api_architecture.jpg"
-                    alt="MLOps Architecture for Anomaly Detection API"
-                  />
+            <article class="card" data-category="ml-ai software">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/real-time-anomaly-detection" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/mlops_api_architecture.webp" alt="MLOps Architecture for Anomaly Detection API" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">MLOps</span>
-                  </div>
-                  <h3>End-to-End Anomaly Detection API</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">MLOps</span>
+                  <h3 class="card__title">End-to-End Anomaly Detection API</h3>
+                  <p class="card__desc">
                     A complete MLOps project demonstrating the full lifecycle of
                     building, testing, and deploying a machine learning API.
                     This system serves an Isolation Forest model via a FastAPI
                     endpoint, containerized with Docker and automated with a
-                    full CIpipeline using GitHub Actions for testing and
+                    full CI pipeline using GitHub Actions for testing and
                     deployment.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>FastAPI</span>
-                    <span>Docker</span>
-                    <span>Pytest</span>
-                    <span>GitHub Actions</span>
-                    <span>MLOps</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>FastAPI</li><li>Docker</li><li>Pytest</li><li>GitHub Actions</li><li>MLOps</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Project 7 - ML/AI -->
-            <div class="project-card" data-category="ml-ai">
-              <a
-                href="https://github.com/Gomes-Gustavo/agentic-skill-mapper"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/agentic_career_advisor.jpg"
-                    alt="AI Agentic Career Advisor"
-                  />
+            <article class="card" data-category="ml-ai">
+              <a class="card__link" href="https://github.com/Gomes-Gustavo/agentic-skill-mapper" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/agentic_career_advisor.webp" alt="AI Agentic Career Advisor" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">LLM / Agents</span>
-                  </div>
-                  <h3>Agentic Career Advisor</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">LLM / Agents</span>
+                  <h3 class="card__title">Agentic Career Advisor</h3>
+                  <p class="card__desc">
                     A multi-agent AI system that generates personalized career
                     plans. It analyzes job market data, identifies a user's
                     skill gaps, and recommends free learning resources using
                     LangChain and a locally-run Llama 3 LLM.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>LangChain</span>
-                    <span>Ollama</span>
-                    <span>NLP</span>
-                    <span>AI Agents</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>LangChain</li><li>Ollama</li><li>NLP</li><li>AI Agents</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
 
             <!-- Reservation API -->
-            <div class="project-card" data-category="software">
-              <a
-                href="https://github.com/Maua-Dev/reservation_api"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img
-                    src="assets/images/reservation.jpg"
-                    alt="Mauá Reservation"
-                  />
+            <article class="card" data-category="software">
+              <a class="card__link" href="https://github.com/Maua-Dev/reservation_api" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/reservation.webp" alt="Mauá Reservation" width="701" height="400" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">Backend / Cloud</span>
-                  </div>
-                  <h3>Mauá Reservation</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">Backend / Cloud</span>
+                  <h3 class="card__title">Mauá Reservation</h3>
+                  <p class="card__desc">
                     A web platform developed as part of Dev Community Mauá that
                     enables students and staff to reserve sports courts at the
                     CEAF (Centro de Esportes e Atividades Físicas). The system
@@ -420,153 +312,112 @@
                     efficiently manage reservations, approve requests, and
                     organize scheduling.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>RESTful API</span>
-                    <span>NoSQL</span>
-                    <span>Docker</span>
-                    <span>AWS</span>
-                    <span>Apidog</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>RESTful API</li><li>NoSQL</li><li>Docker</li><li>AWS</li><li>Apidog</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
+
             <!-- Microservice User Project -->
-            <div class="project-card" data-category="software">
-              <a
-                href="https://github.com/Maua-Dev/reservation_mss_user"
-                class="project-card-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="project-image">
-                  <img src="assets/images/user.jpg" alt="User Microservice" />
+            <article class="card" data-category="software">
+              <a class="card__link" href="https://github.com/Maua-Dev/reservation_mss_user" target="_blank" rel="noopener noreferrer">
+                <div class="card__media">
+                  <img src="assets/images/user.webp" alt="User Microservice" width="960" height="960" loading="lazy" decoding="async" />
                 </div>
-                <div class="project-content">
-                  <div class="project-meta">
-                    <span class="project-category">Microservices</span>
-                  </div>
-                  <h3>User Microservice</h3>
-                  <p>
+                <div class="card__body">
+                  <span class="card__category">Microservices</span>
+                  <h3 class="card__title">User Microservice</h3>
+                  <p class="card__desc">
                     A specialized component of the Mauá Reservation platform
                     responsible for user authentication, authorization, and
                     profile management. Designed as an independent microservice
                     to handle user-related operations.
                   </p>
-                  <div class="project-tech">
-                    <span>Python</span>
-                    <span>RESTful API</span>
-                    <span>Microservices</span>
-                    <span>Authentication</span>
-                    <span>Docker</span>
-                    <span>AWS</span>
-                  </div>
+                  <ul class="tags">
+                    <li>Python</li><li>RESTful API</li><li>Microservices</li><li>Authentication</li><li>Docker</li><li>AWS</li>
+                  </ul>
                 </div>
               </a>
-            </div>
+            </article>
           </div>
         </div>
       </section>
+
       <!-- Skills -->
-      <section id="skills" class="skills">
-        <div class="container">
-          <div class="section-header" data-aos="fade-up">
+      <section id="skills" class="section skills">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="section-label">03 — Expertise</span>
             <h2 class="section-title">Skills &amp; Technologies</h2>
           </div>
-          <div class="skills-grid">
-            <div class="skills-group" data-aos="fade-up" data-aos-delay="50">
-              <h3 class="skills-group-title">Languages</h3>
-              <div class="skills-tags">
-                <span>Python</span><span>SQL</span><span>R</span
-                ><span>JavaScript</span><span>C</span><span>Java</span>
-              </div>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Languages</h3>
+              <ul class="tags">
+                <li>Python</li><li>SQL</li><li>R</li><li>JavaScript</li><li>C</li><li>Java</li>
+              </ul>
             </div>
-            <div class="skills-group" data-aos="fade-up" data-aos-delay="100">
-              <h3 class="skills-group-title">Deep Learning &amp; GenAI</h3>
-              <div class="skills-tags">
-                <span>CNNs</span><span>Sequence Models</span
-                ><span>Transformers</span><span>Transfer Learning</span
-                ><span>LLMs</span><span>RAG</span><span>GANs</span
-                ><span>Prompt Engineering</span>
-              </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">Deep Learning &amp; GenAI</h3>
+              <ul class="tags">
+                <li>CNNs</li><li>Sequence Models</li><li>Transformers</li><li>Transfer Learning</li><li>LLMs</li><li>RAG</li><li>GANs</li><li>Prompt Engineering</li>
+              </ul>
             </div>
-            <div class="skills-group" data-aos="fade-up" data-aos-delay="150">
-              <h3 class="skills-group-title">Advanced Analytics</h3>
-              <div class="skills-tags">
-                <span>Time Series</span><span>AI Agents</span
-                ><span>Mathematical Optimization</span><span>Simulation</span
-                ><span>Predictive Modeling</span><span>Causal Inference</span
-                ><span>Dimensionality Reduction</span
-                ><span>Reinforcement Learning</span>
-              </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">Advanced Analytics</h3>
+              <ul class="tags">
+                <li>Time Series</li><li>AI Agents</li><li>Mathematical Optimization</li><li>Simulation</li><li>Predictive Modeling</li><li>Causal Inference</li><li>Dimensionality Reduction</li><li>Reinforcement Learning</li>
+              </ul>
             </div>
-            <div class="skills-group" data-aos="fade-up" data-aos-delay="200">
-              <h3 class="skills-group-title">MLOps &amp; Cloud</h3>
-              <div class="skills-tags">
-                <span>AWS</span><span>Docker</span><span>SQL &amp; NoSQL</span
-                ><span>Model Deployment</span><span>CI/CD</span
-                ><span>FastAPI</span>
-              </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">MLOps &amp; Cloud</h3>
+              <ul class="tags">
+                <li>AWS</li><li>Docker</li><li>SQL &amp; NoSQL</li><li>Model Deployment</li><li>CI/CD</li><li>FastAPI</li>
+              </ul>
             </div>
-            <div class="skills-group" data-aos="fade-up" data-aos-delay="250">
-              <h3 class="skills-group-title">Libraries &amp; Frameworks</h3>
-              <div class="skills-tags">
-                <span>Pandas</span><span>NumPy</span><span>Scikit-learn</span
-                ><span>TensorFlow</span><span>PyTorch</span><span>Keras</span
-                ><span>LangChain</span><span>Streamlit</span
-                ><span>Matplotlib</span><span>Seaborn</span>
-              </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">Libraries &amp; Frameworks</h3>
+              <ul class="tags">
+                <li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>Keras</li><li>LangChain</li><li>Streamlit</li><li>Matplotlib</li><li>Seaborn</li>
+              </ul>
             </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="container">
-        <div class="footer-inner">
-          <div class="footer-left">
-            <p class="footer-name">Gustavo Gomes</p>
-            <p class="footer-tagline">AI &amp; Advanced Analytics</p>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer__top">
+          <div>
+            <p class="footer__name">Gustavo Gomes</p>
+            <p class="footer__tagline">AI &amp; Advanced Analytics</p>
           </div>
-          <div class="footer-right">
-            <div class="social-links">
-              <a
-                href="https://github.com/Gomes-Gustavo"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                ><i class="fab fa-github"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/gustavo-alves-gomes/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                ><i class="fab fa-linkedin"></i
-              ></a>
-              <a href="mailto:gustavo.agomes@outlook.com" aria-label="Email"
-                ><i class="fas fa-envelope"></i
-              ></a>
+          <div class="footer__contact">
+            <div class="social">
+              <a href="https://github.com/Gomes-Gustavo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/gustavo-alves-gomes/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+              </a>
+              <a href="mailto:gustavo.agomes@outlook.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></g></svg>
+              </a>
             </div>
-            <p class="footer-email">gustavo.agomes@outlook.com</p>
+            <p class="footer__email">gustavo.agomes@outlook.com</p>
           </div>
         </div>
-        <div class="footer-bottom">
+        <div class="footer__bottom">
           <p>&copy; 2025 Gustavo Gomes</p>
-          <p class="freepik-credit">
-            <a
-              href="http://www.freepik.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Images by Freepik</a
-            >
+          <p>
+            <a href="http://www.freepik.com" target="_blank" rel="noopener noreferrer">Images by Freepik</a>
           </p>
         </div>
       </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js" defer></script>
   </body>
 </html>
